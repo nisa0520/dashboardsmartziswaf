@@ -1,14 +1,14 @@
 import { createRouter, createWebHistory } from "vue-router";
  
-// import dashboard from '../pages/master/dashboard'
 import DefaultLayout from '../layout/DefaultLayout'
-
 import home from '../pages/home'
+import Wizard from "../pages/Wizard";
 
 // Data Master
 import dataMaster from '../pages/dataMaster'
 import dataMasjid from "../pages/dataMaster/dataMasjid";
 // import editMasjid from "..pages/dataMaster/editMasjid"
+import lihatUmat from "../pages/dataMaster/lihatUmat"
 
 import dataUmat from '../pages/dataMaster/dataUmat';
 import jenisKurban from "../pages/dataMaster/jenisKurban";
@@ -21,12 +21,20 @@ import mustahik from "../pages/manajemenZakat/mustahik";
 import hitKalkulasi from "../pages/manajemenZakat/hitKalkulasi";
 import kalPembagi from "../pages/manajemenZakat/kalPembagi";
 import distZakat from "../pages/manajemenZakat/distZakat";
+import arsipMuzakki from "../pages/manajemenZakat/arsipMuzakki";
+import arsipAsnaf from "../pages/manajemenZakat/arsipAsnaf"
+import tambahAsnaf from "../pages/manajemenZakat/tambahAsnaf"
+import tambahDist from "../pages/manajemenZakat/tambahDist"
+import tambahFitrah from "../pages/manajemenZakat/tambahFitrah"
+import tambahMal from "../pages/manajemenZakat/tambahMal"
 
 // Manajemen Kurban
 import manajemenKurban from "../pages/manajemenKurban";
 import kurban from "../pages/manajemenKurban/kurban";
 import distKurban from "../pages/manajemenKurban/distKurban";
 import laporanKurban from "../pages/manajemenKurban/laporanKurban";
+import tambahKurban from "../pages/manajemenKurban/tambahKurban"
+import tambahDistKurban from "../pages/manajemenKurban/tambahDistKurban"
 
 // Laporan
 import laporan from "../pages/laporan";
@@ -35,12 +43,15 @@ import laporan from "../pages/laporan";
 import catatan from "../pages/catatan";
 import pengeluaran from "../pages/catatan/pengeluaran";
 import kategori from "../pages/catatan/kategori";
+import tambahCatatan from "../pages/catatan/tambahCatatan"
+import tambahKate from "../pages/catatan/tambahKate"
 
 // Pengaturan
 import pengaturan from "../pages/pengaturan";
 import bahasa from "../pages/pengaturan/bahasa";
 import pengCatatan from "../pages/pengaturan/pengCatatan";
 
+// Profil
 import profile from "../pages/profile";
 import sandi from '../pages/sandi';
 import pin from '../pages/pin';
@@ -70,14 +81,18 @@ import pin from '../pages/pin';
         // {
         //   name: 'editMasjid',
         //   path: 'dataMaster/editMasjid',
-        //   component:editMasjid,
-        //   meta: { title: 'Edit Data Masjid' }
+        //   component:editMasjid
         // },
          {
           name: 'dataUmat',
           path: 'dataMaster/dataUmat',
           component:dataUmat,
           meta: { title: 'Data Umat' }
+        },
+        {
+          name: 'lihatUmat',
+          path: 'dataMaster/lihatUmat',
+          component:lihatUmat
         },
         {
           name: 'jenisKurban',
@@ -97,10 +112,35 @@ import pin from '../pages/pin';
           component:manajemenZakat,
         },
         {
+          name: 'arsipMuzakki',
+          path: 'manajemenZakat/arsipMuzakki',
+          component:arsipMuzakki
+        },
+        {
           name: 'kelolaZakat',
           path: 'manajemenZakat/kelolaZakat',
           component:kelolaZakat,
           meta: { title: 'Kelola Zakat Fitrah' }
+        },
+        {
+          name: 'arsipAsnaf',
+          path: 'manajemenZakat/arsipAsnaf',
+          component:arsipAsnaf
+        },
+        {
+          name: 'tambahAsnaf',
+          path: 'manajemenZakat/tambahAsnaf',
+          component:tambahAsnaf
+        },
+        {
+          name: 'tambahFitrah',
+          path: 'manajemenZakat/tambahFitrah',
+          component:tambahFitrah
+        },
+        {
+          name: 'tambahMal',
+          path: '/manajemenZakat/tambahMal',
+          component:tambahMal
         },
          {
           name: 'mustahik',
@@ -127,6 +167,11 @@ import pin from '../pages/pin';
           meta: { title: 'Distribusi Zakat' }
         },
         {
+          name: 'tambahDist',
+          path: 'manajemenZakat/tambahDist',
+          component:tambahDist
+        },
+        {
           name: 'manajemenKurban',
           path: '/manajemenKurban',
           component:manajemenKurban,
@@ -137,11 +182,21 @@ import pin from '../pages/pin';
           component:kurban,
           meta: { title: 'Daftar Kurban' }
         },
+        {
+          name: 'tambahKurban',
+          path: 'manajemenKurban/tambahKurban',
+          component:tambahKurban
+        },
          {
           name: 'distKurban',
           path: '/manajemenKurban/distKurban',
           component:distKurban,
           meta: { title: 'Distribusi Kurban' }
+        },
+        {
+          name: 'tambahDistKurban',
+          path: '/manajemenZakat/tambahDistKurban',
+          component:tambahDistKurban
         },
          {
           name: 'laporanKurban',
@@ -159,6 +214,11 @@ import pin from '../pages/pin';
           path: '/catatan',
           component:catatan,
         },
+        {
+          name: 'tambahCatatan',
+          path: '/catatan/tambahCatatan',
+          component:tambahCatatan,
+        },
          {
           name: 'pengeluaran',
           path: '/catatan/pengeluaran',
@@ -170,6 +230,11 @@ import pin from '../pages/pin';
           path: '/catatan/kategori',
           component:kategori,
           meta: { title: 'Kategori Pengeluaran' }
+        },
+        {
+          name: 'tambahKate',
+          path: '/catatan/tambahKate',
+          component:tambahKate
         },
          {
           name: 'pengaturan',
@@ -205,6 +270,11 @@ import pin from '../pages/pin';
           path: '/pin',
           component:pin,
           meta: { title: 'Profil'}
+        },
+        {
+          name: 'Wizard',
+          path: '/Wizard',
+          component:Wizard
         }
       ]
     },

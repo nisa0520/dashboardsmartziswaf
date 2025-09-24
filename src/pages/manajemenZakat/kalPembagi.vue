@@ -1,7 +1,5 @@
 <template>
-  <!-- <div class="absolute inset-x-0 top-0 -z-10">
-   <img src="bg6.png" alt="background" class="w-full">
-   </div> -->
+<div class="bg-[#F5F6FA] inset-0 z-10">
     <!-- Header -->
     <div class="flex justify-between items-center mb-6">
         <div>
@@ -89,12 +87,12 @@
          <div class="flex justify-between items-center mt-4">
       <div class="flex space-x-12">
         <button
-          class="px-8 py-2 rounded-lg border border-[#4B5D16] text-[#223300] hover:bg-gray-100 text-sm"
+          class="px-8 py-2 rounded-lg border border-[#4B5D16] text-[#223300] hover:bg-[#D9D9D9] text-sm"
         >
           Batal
         </button>
         <button
-          class="px-8 py-2 rounded-lg bg-gradient-to-r from-[#4B5D16] to-[#223300] text-white hover:bg-gray-100 text-sm"
+          class="px-8 py-2 rounded-lg bg-gradient-to-r from-[#4B5D16] to-[#223300] text-white text-sm"
         >
           Simpan
         </button>
@@ -103,6 +101,7 @@
       </form>
     </div>
   </div>
+    </div>
     </div>
 </template>
 

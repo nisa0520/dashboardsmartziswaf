@@ -13,6 +13,10 @@
       </main>
       <!-- Footer -->
     </div>
+
+    <div class="flex h-screen overflow-hidden">
+      <Wizard />
+    </div>
   </div>
 </template>
 

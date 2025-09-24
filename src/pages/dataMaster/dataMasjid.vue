@@ -1,5 +1,5 @@
 <template>
-  <div class="bg-[#F5F6FA] min-h-screen w-full">
+  <div class="bg-[#F5F6FA] inset-0 z-10">
     <!-- Header -->
     <div class="flex justify-between items-center mb-6">
         <div>
@@ -14,7 +14,12 @@
             placeholder="Cari"
             class="rounded-lg px-5 py-1 focus:ring-2 focus:ring-[#223300] outline-none shadow-lg"
           /> 
-          <img src="/search.png" alt="filter" class="w-5 h-5 mr-2"/>
+          <svg
+          xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          ></svg>
+          <!-- <img src="/search.png" alt="filter" class="w-5 h-5 mr-2"/> -->
         </div>
 
          <div class="flex gap-2 mr-5 sm:mt-0 space-x-3">

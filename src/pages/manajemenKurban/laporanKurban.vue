@@ -1,7 +1,5 @@
 <template>
-  <!-- <div class="absolute inset-x-0 top-0 -z-10">
-   <img src="bg6.png" alt="background" class="w-full">
-   </div> -->
+<div class="bg-[#F5F6FA] min-h-screen w-full">
     <!-- Header -->
     <div class="flex justify-between items-center mb-6">
         <div>
@@ -9,9 +7,11 @@
         </div>
       </div>
       <div class="flex mb-8 space-x-3">
-         <option class="bg-white text-[#223300] px-4 py-2 rounded-lg shadow-lg text-sm">
-            Tahun
-         </option>
+        <select class="bg-white text-[#223300] px-4 py-2 rounded-lg shadow-lg text-sm">
+         <option>Tahun</option>
+         <option>2025</option>
+         <option>2024</option>
+         </select>
       </div>
 
  <!-- Data Table Section -->
@@ -19,7 +19,7 @@
       <h3 class="text-lg font-semibold text-[#223300] text-left mb-4">Laporan Kegiatan</h3>
       <div class="overflow-x-auto">
         <table class="w-full text-sm">
-          <thead class="bg-[#223300]">
+          <thead class="bg-[#223300] border-b">
             <tr>
               <th class="text-left py-3 px-4 font-semibold text-white">Jumlah Pengurban</th>
               <th class="text-left py-3 px-4 font-semibold text-white">Data Kurban</th>
@@ -52,7 +52,7 @@
           </tbody>
         </table>
       </div>
-      
+    </div>
     </div>
 </template>
 

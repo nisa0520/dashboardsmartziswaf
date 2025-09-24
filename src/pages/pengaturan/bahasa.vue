@@ -1,7 +1,5 @@
 <template>
-  <!-- <div class="absolute inset-x-0 top-0 -z-10">
-    <img src="bg6.png" alt="background" class="w-full" />
-  </div> -->
+<!-- <div class="absolute inset-x-0 top-0 -z-10 bg-[#F5F6FA]"> -->
   <!-- Header -->
   <div class="flex justify-between items-center mb-6">
     <div>

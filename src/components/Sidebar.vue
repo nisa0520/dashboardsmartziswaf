@@ -1,52 +1,57 @@
 <template>
   <aside
     :class="[
-      'h-screen p-4 flex flex-col transition-all duration-300',
-      collapsed ? 'w-20' : 'w-60',
+      'h-screen p-4 flex flex-col transition-all duration-300 relative',
+      collapsed ? 'w-20' : 'w-70',
       'bg-white text-black overflow-y-auto'
     ]"
   >
-    <!-- Sidebar header toggles collapse -->
-    <div
-      class="flex items-center gap-3 mb-4 text-lg rounded-md cursor-pointer p-2 text-black"
-      @click="toggleSidebar"
-    >
-      <span class="text-xl min-w-6"></span>
+    <!-- Sidebar header -->
+    <div class="flex items-center gap-3 mb-4 relative">
       <img src="/logo.png" alt="Logo" class="h-8 w-16" />
-      <span v-if="!collapsed">SMART</span>
-      <span v-if="!collapsed" class="font-blod">ZISWAF</span>
+      <span v-if="!collapsed" class="font-semibold text-[#223300]">SMART ZISWAF</span>
+
+      <!-- Toggle Button bulat hijau -->
+      <button
+        @click="toggleSidebar"
+        class="absolute -right-3 top-1/2 transform -translate-y-1/2 
+               bg-[#223300] text-white w-6 h-6 rounded-full flex items-center justify-center 
+               shadow-md hover:bg-green-600 transition">
+        <span v-if="collapsed">›</span>
+        <span v-else>‹</span>
+      </button>
     </div>
 
-    <nav class="flex flex-col gap-2">
+    <!-- Menu -->
+    <nav class="flex flex-col gap-2 border-b">
       <!-- Dashboard Link -->
       <RouterLink
-  to="/"
-  class="flex items-center gap-3 p-2 rounded-md text-[#223300]/50 hover:bg-[#4B5D16]"
-  exact-active-class="bg-[#223300] text-white font-semibold"
->
-  <svg xmlns="http://www.w3.org/2000/svg"
-       viewBox="0 0 20 20"
-       fill="white"
-       class="h-6 w-6 text-inherit">
-    <path fill-rule="evenodd"
-          d="M9.293 2.293a1 1 0 0 1 1.414 0l7 7A1 1 0 0 1 17 11h-1v6a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-6H3a1 1 0 0 1-.707-1.707l7-7Z"
-          clip-rule="evenodd" />
-  </svg>
-  <span v-if="!collapsed" class="text-sm">Beranda</span>
-</RouterLink>
+        to="/"
+        class="flex items-center gap-3 p-2 rounded-md text-[#223300]/50 hover:bg-[#4B5D16]"
+        exact-active-class="bg-[#223300] text-white font-semibold"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg"
+             viewBox="0 0 20 20"
+             fill="white"
+             class="h-6 w-6 text-inherit">
+          <path fill-rule="evenodd"
+                d="M9.293 2.293a1 1 0 0 1 1.414 0l7 7A1 1 0 0 1 17 11h-1v6a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-6H3a1 1 0 0 1-.707-1.707l7-7Z"
+                clip-rule="evenodd" />
+        </svg>
+        <span v-if="!collapsed" class="text-sm">Beranda</span>
+      </RouterLink>
 
-      <!-- Dynamic Sections with submenus -->
+      <!-- Dynamic Sections -->
       <template v-for="(section, index) in menuSections" :key="index">
         <div
-          class="flex items-center gap-3 p-2 rounded-md text-[#223300]/50  hover:bg-[#223300] hover:text-white cursor-pointer"
+          class="flex items-center gap-3 p-2 rounded-md text-[#223300]/50 hover:bg-[#223300] hover:text-white cursor-pointer"
           @click="toggleSubmenu(index)"
         >
-          <span class="text-xl min-w-6 text-left text-white font-semibold">{{ section.icon }}</span>
+          <span class="text-xl min-w-6">{{ section.icon }}</span>
           <span v-if="!collapsed" class="text-sm">{{ section.label }}</span>
           <span
             v-if="!collapsed"
             class="ml-auto text-sm leading-none"
-            :class="{ 'rotate-0': openSubmenus[index] }"
           >
             {{ openSubmenus[index] ? "▾" : "▸" }}
           </span>
@@ -72,6 +77,15 @@
       <!-- Settings Link -->
       <RouterLink
         to="/laporan"
+        class="flex items-center gap-3 p-2 rounded-md text-[#223300]/50 font-medium hover:bg-[#223300] hover:text-white"
+        exact-active-class="bg-[#223300] text-white font-semibold"
+      >
+        <span class="text-xl min-w-6 text-center">⚙️</span>
+        <span v-if="!collapsed" class="text-sm">Laporan</span>
+      </RouterLink>
+
+      <RouterLink
+        to="/Wizard"
         class="flex items-center gap-3 p-2 rounded-md text-[#223300]/50 font-medium hover:bg-[#223300] hover:text-white"
         exact-active-class="bg-[#223300] text-white font-semibold"
       >
@@ -105,7 +119,7 @@ const toggleSubmenu = (index) => {
 // Menu config
 const menuSections = [
   {
-    icon: "👍",
+    icon: "",
     label: "Data Master",
     children: [
       { label: "Data Masjid", to: "/dataMaster/dataMasjid" },
