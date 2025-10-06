@@ -3,13 +3,15 @@ import { createRouter, createWebHistory } from "vue-router";
 import DefaultLayout from '../layout/DefaultLayout'
 import home from '../pages/home'
 import Wizard from "../pages/Wizard";
+import login from "../components/login";
 
 // Data Master
 import dataMaster from '../pages/dataMaster'
 import dataMasjid from "../pages/dataMaster/dataMasjid";
 // import editMasjid from "..pages/dataMaster/editMasjid"
 import lihatUmat from "../pages/dataMaster/lihatUmat"
-
+import dataSampah from "../pages/dataMaster/dataSampah"
+import lihatAsnaf from "../pages/dataMaster/lihatAsnaf"
 import dataUmat from '../pages/dataMaster/dataUmat';
 import jenisKurban from "../pages/dataMaster/jenisKurban";
 import cluster from "../pages/dataMaster/cluster";
@@ -78,11 +80,11 @@ import pin from '../pages/pin';
           component:dataMasjid,
           meta: { title: 'Data Masjid' }
         },
-        // {
-        //   name: 'editMasjid',
-        //   path: 'dataMaster/editMasjid',
-        //   component:editMasjid
-        // },
+        {
+          name: 'dataSampah',
+          path: 'dataMaster/dataSampah',
+          component:dataSampah
+        },
          {
           name: 'dataUmat',
           path: 'dataMaster/dataUmat',
@@ -93,6 +95,11 @@ import pin from '../pages/pin';
           name: 'lihatUmat',
           path: 'dataMaster/lihatUmat',
           component:lihatUmat
+        },
+        {
+          name: 'lihatAsnaf',
+          path: 'dataMaster/lihatAsnaf',
+          component:lihatAsnaf
         },
         {
           name: 'jenisKurban',
@@ -195,7 +202,7 @@ import pin from '../pages/pin';
         },
         {
           name: 'tambahDistKurban',
-          path: '/manajemenZakat/tambahDistKurban',
+          path: '/manajemenKurban/tambahDistKurban',
           component:tambahDistKurban
         },
          {
@@ -278,7 +285,10 @@ import pin from '../pages/pin';
         }
       ]
     },
-       
+    {
+    path: '/login',
+    component: login,
+    }
   ];
 const router = Router();
 export default router;

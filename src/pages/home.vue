@@ -9,10 +9,68 @@
 
       <div class="flex flex-wrap items-center justify-between mb-4">
       <div class="flex items-center justify-between mb-4 space-x-3">
-        <button class="flex items-center gap-2 bg-white text-[#223300] px-4 py-2 rounded-lg shadow-lg text-sm hover:bg-[#D9D9D9]">
-          <span><img src="filter.png" alt="filter" class="w-5 h-5 inline-block" />
-          Filter</span>
-        </button>
+
+        <!-- Tombol Filter -->
+        <div class="relative">
+          <button
+            @click="showFilter = !showFilter"
+            class="flex items-center gap-2 bg-white text-[#223300] px-4 py-2 rounded-lg shadow-lg text-sm font-bold hover:bg-[#D9D9D9]"
+          >
+            <img src="/filter.png" alt="filter" class="w-5 h-5" />
+            <span>Filter</span>
+          </button>
+
+          <!-- Popup Filter -->
+          <transition name="fade">
+            <div
+              v-if="showFilter"
+              class="absolute top-12 left-0 bg-white shadow-lg border border-gray-200 rounded-lg p-4 w-86 z-50"
+            >
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="font-semibold text-[#223300]">Filter</h3>
+              </div>
+
+              <div class="space-y-4">
+                <!-- Date Range -->
+                <div>
+                  <p class="text-xs font-medium text-gray-600 mb-1">Tanggal</p>
+                  <div class="flex items-center space-x-2">
+                    <input type="date" class="border rounded-md px-2 py-1 text-sm w-full" v-model="filter.from" />
+                    <span class="text-gray-500 text-xs">to</span>
+                    <input type="date" class="border rounded-md px-2 py-1 text-sm w-full" v-model="filter.to" />
+                  </div>
+                </div>
+
+                <!-- Status -->
+                <div>
+                  <p class="text-xs font-medium text-gray-600 mb-1">Tahun</p>
+                  <select class="border rounded-md px-2 py-1 text-sm w-full" v-model="filter.status">
+                    <option value="">2025</option>
+                    <option value="aktif">2024</option>
+                    <option value="nonaktif">2023</option>
+                  </select>
+                </div>
+
+                <!-- Tombol Apply -->
+                <div class="flex justify-between mt-4">
+                  <button
+                    @click="resetFilter"
+                    class="px-4 py-2 bg-gray-100 rounded-md text-sm text-gray-700 hover:bg-gray-200"
+                  >
+                    Reset
+                  </button>
+                  <button
+                    @click="applyFilter"
+                    class="px-4 py-2 bg-[#223300] text-white rounded-md text-sm hover:bg-[#4B5D16]"
+                  >
+                    Apply Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </transition>
+        </div>
+
         <button class="flex items-center gap-2 bg-[#6CA101] text-white px-4 py-2 rounded-lg text-sm shadow-lg hover:bg-[#4B5D16]">
           <span><img src="book2.png" alt="filter" class="w-5 h-5 inline-block" />
           Buku Panduan</span>
@@ -35,28 +93,53 @@
       </div>
       </div>
 
-         <!-- Modal Tambah Data -->
-      <div v-if="tambahData" style="background: rgba(128, 128, 128, 0.37);" class="bg-gray-200 fixed inset-0 flex items-center justify-center">
-      <div class="bg-white shadow rounded-md p-6 max-w-lg w-full">
-        <img @click="tambahData = false" src="/close.png" class="flex justify justify-end h-6 w-6 mb-4">
-      <!-- <h2 class="text-lg font-semibold text-[#223300] mb-2 text-left">Tambah Zakat</h2> -->
-    <div class="flex justify-between space-x-6">
-    <RouterLink to="/manajemenZakat/tambahFitrah">
-      <div class="bg-[#4B5D16]/10 border-2 border-dashed border-[#223300] p-3 rounded-lg">
-        <img src="/rice10.png" class="w-full relative h-auto p-1">
-        <h3 class="font-semibold text-[#223300] text-xl">Zakat Fitrah</h3>
-      </div>
-    </RouterLink>
+          <!-- Modal Tambah Data -->
+<div
+  v-if="tambahData"
+  style="background: rgba(128, 128, 128, 0.37);"
+  class="fixed inset-0 flex items-center justify-center z-50"
+>
+  <div class="relative bg-white shadow-xl rounded-xl p-6 max-w-md w-full">
+    <!-- Tombol Close -->
+    <img
+      @click="tambahData = false"
+      src="/close.png"
+      alt="Tutup"
+      class="absolute top-4 right-4 h-5 w-5 cursor-pointer hover:opacity-80 transition"
+    />
 
-    <RouterLink to="/manajemenZakat/tambahMal">
-      <div class="bg-[#4B5D16]/10 border-2 border-dashed border-[#223300] p-3 rounded-lg">
-        <img src="/coin.png" class="w-full relative h-auto p-1">
-        <h3 class="font-semibold text-[#223300] text-xl">Zakat Mal</h3>
-      </div>
-    </RouterLink>
-      </div>
-      </div>
+    <!-- Isi Modal -->
+    <div class="flex justify-between space-x-4 mt-6">
+      <!-- Zakat Fitrah -->
+      <RouterLink to="/manajemenZakat/tambahFitrah" class="flex-1">
+        <div
+          class="bg-[#4B5D16]/10 border-2 border-dashed border-[#223300] p-3 rounded-lg hover:bg-[#4B5D16]/20 transition text-center"
+        >
+          <img
+            src="/rice10.png"
+            class="w-20 h-20 mx-auto mb-2"
+            alt="Zakat Fitrah"
+          />
+          <h3 class="font-semibold text-[#223300] text-lg">Zakat Fitrah</h3>
+        </div>
+      </RouterLink>
+
+      <!-- Zakat Mal -->
+      <RouterLink to="/manajemenZakat/tambahMal" class="flex-1">
+        <div
+          class="bg-[#4B5D16]/10 border-2 border-dashed border-[#223300] p-3 rounded-lg hover:bg-[#4B5D16]/20 transition text-center"
+        >
+          <img
+            src="/coin.png"
+            class="w-20 h-20 mx-auto mb-2"
+            alt="Zakat Mal"
+          />
+          <h3 class="font-semibold text-[#223300] text-lg">Zakat Mal</h3>
+        </div>
+      </RouterLink>
     </div>
+  </div>
+</div>
 
 <!-- Data Zakat Fitrah & Data Penerimaan -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-20 mb-6">
@@ -64,7 +147,7 @@
   <div>
     <h3 class="text-lg font-semibold text-left text-white mb-4">Data Zakat Fitrah</h3>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-      <div class="bg-white shadow-lg rounded-lg p-4 text-left hover:bg-[#4B5D16]">
+      <div class="bg-white shadow-lg rounded-lg p-4 text-left transition-all duration-300 ">
         <div class="flex items-center justify-center w-8 h-8 bg-[#223300]/50 rounded-full mb-4 ">
           <img src="money.png" class="w-5 h-5 object-contain" />
         </div>
@@ -113,7 +196,7 @@
       </select>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-5 gap-4 mb-4">
-        <div class="bg-white shadow-lg rounded-lg p-4 text-left hover:animate-bounce">
+        <div class="bg-white shadow-lg rounded-lg p-4 text-left">
           <div class="flex items-center justify-center w-8 h-8 bg-[#223300]/50 rounded-full mb-4">
             <img src="money.png" alt="filter" class="w-5 h-5 object-contain" />
           </div>
@@ -179,33 +262,33 @@
     <div class="bg-white rounded-xl shadow-lg p-6">
       <h3 class="text-lg font-semibold text-[#223300] text-left mb-4">Jumlah Muzakki per Cluster</h3>
       <div class="overflow-x-auto">
-        <table class="w-full text-sm">
+        <table class="w-full text-sm border-collapse border border-gray-300">
           <thead class="bg-[#223300]">
             <tr class="border-b border-white">
-              <th class="text-left py-3 px-4 font-semibold text-white">No</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Nama Cluster</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Jumlah Keluarga</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Jumlah Jiwa</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Jumlah Uang</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Jumlah Beras</th>
+              <th class="text-left py-3 px-4 font-semibold text-white border border-gray-300">No</th>
+              <th class="text-left py-3 px-4 font-semibold text-white border border-gray-300">Nama Cluster</th>
+              <th class="text-left py-3 px-4 font-semibold text-white border border-gray-300">Jumlah Keluarga</th>
+              <th class="text-left py-3 px-4 font-semibold text-white border border-gray-300">Jumlah Jiwa</th>
+              <th class="text-left py-3 px-4 font-semibold text-white border border-gray-300">Jumlah Uang</th>
+              <th class="text-left py-3 px-4 font-semibold text-white border border-gray-300">Jumlah Beras</th>
             </tr>
           </thead>
           <tbody>
-            <tr class="border-b border-white hover:bg-gray-50 text-left text-black bg-[#223300]/50">
-              <td class="py-3 px-4">1</td>
-              <td class="py-3 px-4">GAHARDJA</td>
-              <td class="py-3 px-4">1</td>
-              <td class="py-3 px-4">3</td>
-              <td class="py-3 px-4">Rp40.000.000</td>
-              <td class="py-3 px-4">40 kg</td>
+            <tr class="text-left text-black bg-[#223300]/50">
+              <td class="py-3 px-4 border border-gray-300">1</td>
+              <td class="py-3 px-4 border border-gray-300">BANDUNG</td>
+              <td class="py-3 px-4 border border-gray-300">1</td>
+              <td class="py-3 px-4 border border-gray-300">3</td>
+              <td class="py-3 px-4 border border-gray-300">Rp40.000.000</td>
+              <td class="py-3 px-4 border border-gray-300">40 kg</td>
             </tr>
-            <tr class="border-b border-gray-100 hover:bg-gray-50 text-left text-black bg-[#223300]/25">
-              <td class="py-3 px-4">2</td>
-              <td class="py-3 px-4">UNCOM</td>
-              <td class="py-3 px-4">1</td>
-              <td class="py-3 px-4">3</td>
-              <td class="py-3 px-4">Rp40.000.000</td>
-              <td class="py-3 px-4">40 kg</td>
+            <tr class="text-left text-black bg-[#223300]/25">
+              <td class="py-3 px-4 border border-gray-300">2</td>
+              <td class="py-3 px-4 border border-gray-300">BATAM</td>
+              <td class="py-3 px-4 border border-gray-300">1</td>
+              <td class="py-3 px-4 border border-gray-300">3</td>
+              <td class="py-3 px-4 border border-gray-300">Rp40.000.000</td>
+              <td class="py-3 px-4 border border-gray-300">40 kg</td>
             </tr>
           </tbody>
         </table>
@@ -230,12 +313,33 @@ export default {
   name: 'BerandaDashboard',
   data() {
     return {
-      tambahData: false
+      tambahData: false,
+      showFilter: false,
+      filter: {
+        from: '',
+        status: ''
+      }
+    }
+  },
+   methods: {
+    resetFilter() {
+      this.filter = { from: '', status: '' };
+    },
+    applyFilter() {
+      this.showFilter = false;
+      console.log('Filter diterapkan:', this.filter);
     }
   }
 }
 </script>
 
 <style>
-/* Custom styles jika diperlukan */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.2s;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
 </style>

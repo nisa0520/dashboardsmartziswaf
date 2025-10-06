@@ -4,6 +4,9 @@
 
  @import url("https://fonts.googleapis.com/icon?family=Material+Icons");
 
+@import "preline/variants.css";
+@source "../../node_modules/preline/dist/*.js";
+
  @layer base{
   .router-link-exact-active{
     @apply  bg-gray-200 text-gray-800  transition duration-400 ease-in-out

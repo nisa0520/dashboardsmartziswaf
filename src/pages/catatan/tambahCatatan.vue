@@ -1,104 +1,115 @@
 <template>
-<!-- <div class="absolute inset-x-0 top-0 -z-10 bg-[#F5F6FA]"> -->
   <!-- Header -->
   <div class="flex justify-between items-center mb-6">
     <div>
-      <p class="text-lg text-[#223300]">Pengaturan / Pengaturan Bahasa</p>
+      <p class="text-lg text-[#223300]">Catatan / Catatan Pengeluaran / Tambah Catatan Pengeluaran</p>
     </div>
   </div>
 
-  <!-- Data Table Section -->
-  <div class="overflow-x-auto text-left">
-    <div
-      class="mt-10 sm:mx-auto sm:w-full sm:max-w-4xl bg-white shadow-lg p-6 rounded-lg"
-    >
-      <form action="#" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <!-- Added Select Element -->
-        <div>
-          <label for="email" class="block text-sm font-medium text-gray-700 text-left"
-            >Asnaf (Penerima Zakat)</label
-          >
-          <div class="mt-1">
+  <!-- Card -->
+  <div>
+    <div class="bg-white shadow-lg p-6 rounded-lg w-full">
+      <h3 class="text-lg font-semibold text-[#223300] text-left mb-6">
+        Tambah Catatan Pengeluaran
+      </h3>
+
+      <form action="#" method="POST">
+        
+        <!-- Grid 2 kolom untuk input -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4 mb-6">
+          
+          <!-- Tanggal Pengeluaran -->
+          <div>
+            <label for="tanggal" class="block text-sm font-medium text-[#223300] text-left mb-1">
+              Tanggal Pengeluaran
+            </label>
             <input
-              id="email"
-              type="email"
-              name="email"
-              autocomplete="email"
+              id="tanggal"
+              type="date"
               required
-              class="block w-full rounded-md border border-[#ABABAB] px-3 py-2 text-sm focus:border-indigo-500 focus:ring-indigo-500"
-              placeholder="name@email.xyz"
+              class="block w-full rounded-md border border-[#ABABAB] px-3 py-2 text-sm focus:border-[#223300] focus:ring-[#223300] placeholder-gray-400"
             />
           </div>
-        </div>
 
-        <div>
-          <label for="namaDKM" class="block text-sm font-medium text-gray-700 text-left"
-            >Cluster (Alamat)</label
-          >
-          <div class="mt-1">
+          <!-- Kategori Pengeluaran -->
+          <div>
+            <label for="kategori" class="block text-sm font-medium text-[#223300] text-left mb-1">
+              Kategori Pengeluaran
+            </label>
             <input
-              id="namaDKM"
+              id="kategori"
               type="text"
-              name="namaDKM"
-              autocomplete="name"
               required
-              class="block w-full rounded-md border border-[#ABABAB] px-3 py-2 text-sm focus:border-indigo-500 focus:ring-indigo-500"
-              placeholder="Rahmat Adi"
+              class="block w-full rounded-md border border-[#ABABAB] px-3 py-2 text-sm focus:border-[#223300] focus:ring-[#223300] placeholder-gray-400"
+              placeholder="Enter your user name"
             />
           </div>
-        </div>
 
-        <div>
-          <label for="noTelp" class="block text-sm font-medium text-gray-700 text-left"
-            >Muzakki (Pemberi Zakat)</label
-          >
-          <div class="mt-1">
+          <!-- Jumlah -->
+          <div>
+            <label for="jumlah" class="block text-sm font-medium text-[#223300] text-left mb-1">
+              Jumlah
+            </label>
             <input
-              id="noTelp"
-              type="tel"
-              name="noTelp"
-              autocomplete="tel"
-              required
-              class="block w-full rounded-md border border-[#ABABAB] px-3 py-2 text-sm focus:border-indigo-500 focus:ring-indigo-500"
-              placeholder="089xxxxxxx"
-            />
-          </div>
-        </div>
-
-        <div>
-          <label for="alamat" class="block text-sm font-medium text-gray-700 text-left"
-            >Blok (Nomor Alamat)</label
-          >
-          <div class="mt-1">
-            <input
-              id="alamat"
+              id="jumlah"
               type="text"
-              name="alamat"
-              autocomplete="address"
               required
-              class="block w-full rounded-md border border-[#ABABAB] px-3 py-2 text-sm focus:border-indigo-500 focus:ring-indigo-500"
-              placeholder="Jln. ABC No.xx"
+              class="block w-full rounded-md border border-[#ABABAB] px-3 py-2 text-sm focus:border-[#223300] focus:ring-[#223300] placeholder-gray-400"
+              placeholder="Enter your user name"
+            />
+          </div>
+
+          <!-- File -->
+          <div>
+            <label for="file" class="block text-sm font-medium text-[#223300] text-left mb-1">
+              File
+            </label>
+            <input
+              id="file"
+              type="file"
+              required
+              class="block w-full rounded-md border border-[#ABABAB] px-3 py-2 text-sm focus:border-[#223300] focus:ring-[#223300] file:mr-4 file:py-1 file:px-3 file:rounded file:border-0 file:text-sm file:bg-[#4B5D16] file:text-white hover:file:bg-[#3a4a11] file:cursor-pointer"
+            />
+          </div>
+
+          <!-- Keterangan -->
+          <div>
+            <label for="keterangan" class="block text-sm font-medium text-[#223300] text-left mb-1">
+              Keterangan
+            </label>
+            <input
+              id="keterangan"
+              type="text"
+              required
+              class="block w-full rounded-md border border-[#ABABAB] px-3 py-2 text-sm focus:border-[#223300] focus:ring-[#223300] placeholder-gray-400"
+              placeholder="Enter your user name"
             />
           </div>
         </div>
-         <div class="flex justify-between items-center mt-4">
-      <div class="flex space-x-12">
-        <button
-          class="px-8 py-2 rounded-lg border border-[#4B5D16] text-[#223300] hover:bg-gray-100 text-sm"
-        >
-          Batal
-        </button>
-        <button
-          class="px-8 py-2 rounded-lg bg-gradient-to-r from-[#4B5D16] to-[#223300] text-white hover:bg-gray-100 text-sm"
-        >
-          Simpan
-        </button>
-      </div>
-    </div>
+
+        <!-- Tombol -->
+        <div class="flex justify-end gap-4 mt-6">
+          <button
+            type="button"
+            class="px-8 py-2 rounded-lg border border-black/50 text-black font-bold hover:bg-gray-100 text-sm"
+          >
+            Batal
+          </button>
+          <button
+            type="submit"
+            class="px-8 py-2 rounded-lg bg-[#4B5D16] text-white text-sm font-bold hover:bg-[#3a4a11]"
+          >
+            Simpan
+          </button>
+        </div>
+
       </form>
     </div>
   </div>
 </template>
 
 <script>
+export default {
+  name: 'TambahCatatanPengeluaran'
+}
 </script>

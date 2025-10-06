@@ -8,72 +8,74 @@
       </div>
 
  <!-- Data Table Section -->
-    <div class="bg-white rounded-xl shadow-lg p-6">
-      <h3 class="text-lg font-semibold text-[#223300] text-left mb-4">Data Umat</h3>
-      <div class="overflow-x-auto">
-        <table class="w-full text-sm">
-          <thead class="bg-[#223300]">
-            <tr >
-              <th class="text-left py-3 px-4 font-semibold text-white">No</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Nama Kepala Keluarga</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Alamat</th>
-              <th class="text-left py-3 px-4 font-semibold text-white"></th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Jumlah Jiwa</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Zakat</th>
-              <th class="text-left py-3 px-4 font-semibold text-white"></th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Infaq/Shadaqoh/Wakaf</th>
-              <th class="text-left py-3 px-4 font-semibold text-white"></th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Total</th>
-              <th class="text-left py-3 px-4 font-semibold text-white"></th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Tahun</th>
-            </tr>
-            <tr class="border-b border-white">
-              <th class="text-left py-3 px-4 font-semibold text-white"></th>
-              <th class="text-left py-3 px-4 font-semibold text-white"></th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Cluster</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Blok</th>
-              <th class="text-left py-3 px-4 font-semibold text-white"></th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Uang</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Beras</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Uang</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Beras</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Uang</th>
-              <th class="text-left py-3 px-4 font-semibold text-white">Beras</th>
-              <th class="text-left py-3 px-4 font-semibold text-white"></th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="border-b border-white text-left text-black bg-[#223300]/50">
-              <td class="py-3 px-4">1</td>
-              <td class="py-3 px-4">Lani</td>
-              <td class="py-3 px-4">BANDUNG</td>
-              <td class="py-3 px-4">M10</td>
-              <td class="py-3 px-4">2</td>
-              <td class="py-3 px-4">Rp0</td>
-            <td class="py-3 px-4">0 Kg</td>
-            <td class="py-3 px-4">Rp0</td>
-            <td class="py-3 px-4">0 Kg</td>
-            <td class="py-3 px-4">Rp0</td>
-            <td class="py-3 px-4">0 Kg</td>
-            <td class="py-3 px-4">2025</td>
-            </tr>
-             <tr class="border-b border-white hover:bg-gray-50 text-left text-black">
-              <td class="py-3 px-4">JUMLAH</td>
-              <td class="py-3 px-4">1</td>
-              <td class="py-3 px-4"></td>
-              <td class="py-3 px-4"></td>
-              <td class="py-3 px-4">2</td>
-              <td class="py-3 px-4">Rp0</td>
-              <td class="py-3 px-4">0 Kg</td>
-              <td class="py-3 px-4">Rp0</td>
-              <td class="py-3 px-4">Rp0</td>
-              <td class="py-3 px-4">0 Kg</td>
-              <td class="py-3 px-4">Rp0</td>
-              <td class="py-3 px-4">0 Kg</td>
-              </tr>
-          </tbody>
-        </table>
-      </div>
+<div class="bg-white rounded-xl shadow-lg p-6">
+  <h3 class="text-lg font-semibold text-[#223300] text-left mb-4">Data Muzakki</h3>
+  <div class="overflow-x-auto">
+    <table class="w-full text-sm border-collapse border border-gray-300">
+      <thead class="bg-[#223300]">
+        <tr>
+          <th class="py-3 px-4 font-semibold text-white border-r border-gray-300">No</th>
+          <th class="py-3 px-4 font-semibold text-white border-r border-gray-300">Nama Kepala Keluarga</th>
+          <th class="py-3 px-4 font-semibold text-white border-b border-gray-300">Alamat</th>
+          <th class="py-3 px-4 font-semibold text-white border-b border-gray-300"></th>
+          <th class="py-3 px-4 font-semibold text-white border-r border-l border-gray-300">Jumlah Jiwa</th>
+          <th class="py-3 px-4 font-semibold text-white border-b border-gray-300">Zakat</th>
+          <th class="py-3 px-4 font-semibold text-white border-b border-r border-gray-300"></th>
+          <th class="py-3 px-4 font-semibold text-white border-b border-gray-300">Infaq/Shadaqoh/Wakaf</th>
+          <th class="py-3 px-4 font-semibold text-white border-b border-gray-300"></th>
+          <th class="py-3 px-4 font-semibold text-white border-b border-l border-gray-300">Total</th>
+          <th class="py-3 px-4 font-semibold text-white border-b border-r border-gray-300"></th>
+          <th class="py-3 px-4 font-semibold text-white border-r border-gray-300">Tahun</th>
+        </tr>
+        <tr>
+          <th class="py-3 px-4 font-semibold text-white"></th>
+          <th class="py-3 px-4 font-semibold text-white border-r border-l border-gray-300"></th>
+          <th class="py-3 px-4 font-semibold text-white border-r border-gray-300">Cluster</th>
+          <th class="py-3 px-4 font-semibold text-white">Blok</th>
+          <th class="py-3 px-4 font-semibold text-white border-l border-gray-300"></th>
+          <th class="py-3 px-4 font-semibold text-white border border-gray-300">Uang</th>
+          <th class="py-3 px-4 font-semibold text-white border border-gray-300">Beras</th>
+          <th class="py-3 px-4 font-semibold text-white border border-gray-300">Uang</th>
+          <th class="py-3 px-4 font-semibold text-white border border-gray-300">Beras</th>
+          <th class="py-3 px-4 font-semibold text-white border border-gray-300">Uang</th>
+          <th class="py-3 px-4 font-semibold text-white border border-gray-300">Beras</th>
+          <th class="py-3 px-4 font-semibold text-white"></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="text-left text-black bg-[#223300]/50">
+          <td class="py-3 px-4 border border-gray-300">1</td>
+          <td class="py-3 px-4 border border-gray-300">Lani</td>
+          <td class="py-3 px-4 border border-gray-300">BANDUNG</td>
+          <td class="py-3 px-4 border border-gray-300">M10</td>
+          <td class="py-3 px-4 border border-gray-300">2</td>
+          <td class="py-3 px-4 border border-gray-300">Rp0</td>
+          <td class="py-3 px-4 border border-gray-300">0 Kg</td>
+          <td class="py-3 px-4 border border-gray-300">Rp0</td>
+          <td class="py-3 px-4 border border-gray-300">0 Kg</td>
+          <td class="py-3 px-4 border border-gray-300">Rp0</td>
+          <td class="py-3 px-4 border border-gray-300">0 Kg</td>
+          <td class="py-3 px-4 border border-gray-300">2025</td>
+        </tr>
+        <tr class="hover:bg-gray-50 text-left text-black">
+          <td class="py-3 px-4 border border-gray-300">JUMLAH</td>
+          <td class="py-3 px-4 border border-gray-300">1</td>
+          <td class="py-3 px-4 border border-gray-300"></td>
+          <td class="py-3 px-4 border border-gray-300"></td>
+          <td class="py-3 px-4 border border-gray-300">2</td>
+          <td class="py-3 px-4 border border-gray-300">Rp0</td>
+          <td class="py-3 px-4 border border-gray-300">0 Kg</td>
+          <td class="py-3 px-4 border border-gray-300">Rp0</td>
+          <td class="py-3 px-4 border border-gray-300">0 Kg</td>
+          <td class="py-3 px-4 border border-gray-300">Rp0</td>
+          <td class="py-3 px-4 border border-gray-300">0 Kg</td>
+          <td class="py-3 px-4 border border-gray-300"></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
 
       <!-- Modal Edit Data -->
       <div v-if="editData" style="background: rgba(128, 128, 128, 0.37);" class="bg-gray-200 fixed inset-0 flex items-center justify-center">
@@ -129,7 +131,6 @@
         </div>
       </div>
       </div>
-    </div>
     </div>
 </template>
 
