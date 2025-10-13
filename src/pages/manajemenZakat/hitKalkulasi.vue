@@ -9,7 +9,7 @@
 
     <!-- Filter -->
     <div class="flex mb-8 space-x-3">
-      <select class="bg-white text-[#223300] px-4 py-2 rounded-lg shadow-lg text-sm font-bold">
+      <select class="bg-white text-[#223300] px-4 py-2 rounded-lg shadow-lg text-sm font-bold hover:bg-[#D9D9D9]">
         <option>Tahun</option>
         <option>2025</option>
         <option>2024</option>

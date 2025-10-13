@@ -74,7 +74,7 @@
     </tr>
   </tbody>
 </table>
-      </div>
+</div>
       
       <!-- Pagination -->
       <div class="flex justify-between items-center mt-4">

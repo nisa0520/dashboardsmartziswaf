@@ -26,7 +26,7 @@
       <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
     </svg>
   </div>
-      <select class="bg-white text-[#223300] px-4 py-2 rounded-lg shadow-lg text-sm font-semibold">
+      <select class="bg-white text-[#223300] px-4 py-2 rounded-lg shadow-lg text-sm font-semibold hover:bg-[#D9D9D9]">
          <option>Tipe Zakat</option>
          <option>Fitrah</option>
          <option>Mal</option>
@@ -117,7 +117,7 @@
 
        <!-- Modal Hapus Data -->
       <div v-if="deleteData" style="background: rgba(128, 128, 128, 0.37);" 
-     class="bg-gray-200 fixed inset-0 flex items-center justify-center">
+     class="bg-gray-200 fixed inset-0 flex items-center justify-center z-50">
       <div class="bg-white shadow rounded-md px-6 py-6 text-center">
         <div class="flex items-center justify-center mb-4">
         <img src="/mark.png" class="h-20 w-20">

@@ -9,7 +9,6 @@
   <!-- Card -->
   <div>
     <div class="bg-white shadow-lg p-6 rounded-lg w-full">
-
       <form action="#" method="POST">
         <!-- Grid 2 kolom untuk input -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4 mb-6">

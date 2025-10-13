@@ -6,7 +6,7 @@
           <p class="text-lg text-[#223300]">Data Master / Data Umat</p>
         </div>
       </div>
-      <div class="flex mb-8 space-x-3">
+      <div class="flex mb-6 space-x-3">
         <div class="relative w-64">
     <input
       type="text"
@@ -24,7 +24,7 @@
       <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
     </svg>
   </div>
-        <select class="bg-white text-[#223300] font-semibold px-4 py-2 rounded-lg shadow-lg text-sm">
+        <select class="bg-white text-[#223300] font-semibold px-4 py-2 rounded-lg shadow-lg text-sm hover:bg-[#D9D9D9]">
          <option>Tahun</option>
          <option>2025</option>
          <option>2024</option>
@@ -92,8 +92,6 @@
 </template>
 
 <script>
-// import { RouterLink } from 'vue-router';
-
 // import { RouterLink } from 'vue-router';
 
 export default {

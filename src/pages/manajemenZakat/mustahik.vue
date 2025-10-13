@@ -26,7 +26,7 @@
       <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
     </svg>
   </div>
-         <select class="bg-white text-[#223300] px-4 py-2 rounded-lg shadow-lg text-sm font-semibold">
+         <select class="bg-white text-[#223300] px-4 py-2 rounded-lg shadow-lg text-sm font-semibold hover:bg-[#D9D9D9]">
          <option>Tahun</option>
          <option>2025</option>
          <option>2024</option>

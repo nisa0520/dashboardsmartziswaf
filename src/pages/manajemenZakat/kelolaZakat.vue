@@ -286,7 +286,6 @@
     </div>
   </div>
 </div>
-
   </div>
 </div>
 
@@ -359,7 +358,6 @@
     </RouterLink>
   </div>
 </th>
-
 
             </tr>
             <tr class="border-b border-white hover:bg-gray-50 text-left text-black">

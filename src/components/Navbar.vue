@@ -51,7 +51,7 @@
 </RouterLink>
 
 <RouterLink
-  to="/notifications"
+  to="/"
   class="flex items-center gap-2 px-4 py-2 text-sm text-black hover:bg-gray-100"
   @click="closeDropdown"
 >
@@ -124,6 +124,7 @@ onBeforeUnmount(() => {
 // A simple logout handler (customize as needed)
 const handleLogout = () => {
   closeDropdown();
+  localStorage.removeItem('authUser')
   // TODO: call API / clear auth. For now just redirect to login
   router.push("/login");
 };

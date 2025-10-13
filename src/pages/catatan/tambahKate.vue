@@ -63,12 +63,14 @@
 
         <!-- Tombol -->
         <div class="flex justify-end gap-4 mt-6">
+          <RouterLink to="/catatan/kategori">
           <button
             type="button"
             class="px-8 py-2 rounded-lg border border-black/50 text-black hover:bg-gray-100 text-sm font-bold"
           >
             Batal
           </button>
+          </RouterLink>
           <button
             type="submit"
             class="px-8 py-2 rounded-lg bg-[#4B5D16] text-white text-sm font-bold hover:bg-[#3a4a11]"
@@ -83,6 +85,8 @@
 </template>
 
 <script>
+// import { RouterLink } from 'vue-router';
+
 export default {
   name: 'TambahKategoriPengeluaran'
 }

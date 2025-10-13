@@ -40,6 +40,7 @@ import tambahDistKurban from "../pages/manajemenKurban/tambahDistKurban"
 
 // Laporan
 import laporan from "../pages/laporan";
+import laporanNonFi from "../pages/laporanNonFi";
 
 // Catatan
 import catatan from "../pages/catatan";
@@ -217,6 +218,11 @@ import pin from '../pages/pin';
           component:laporan,
         },
          {
+          name: 'laporanNonFi',
+          path: '/laporanNonFi',
+          component:laporanNonFi,
+        },
+         {
           name: 'catatan',
           path: '/catatan',
           component:catatan,
@@ -291,6 +297,21 @@ import pin from '../pages/pin';
     }
   ];
 const router = Router();
+
+// const router = new createRouter({
+//   history: createWebHistory(),
+//   routes
+// });
+
+router.beforeEach((to, from, next) => {
+  const isAuthenticated = localStorage.getItem('authUser')
+  if (to.path !== '/login' && !isAuthenticated) {
+    next('/login')
+  } else {
+    next()
+  }
+})
+
 export default router;
 function Router() {
     const router = new createRouter({

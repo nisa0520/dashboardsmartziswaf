@@ -26,14 +26,14 @@
         <!-- Username -->
         <div>
           <label for="username" class="block text-sm font-medium text-gray-600 text-left">User Name</label>
-          <input type="text" id="username" name="username" placeholder="username@gmail.com"
+          <input v-model="username" type="text" placeholder="Username"
                  class="w-full px-3 py-2 mt-1 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#223300]">
         </div>
         
         <!-- Password -->
         <div>
           <label for="password" class="block text-sm font-medium text-gray-600 text-left">Password</label>
-          <input type="password" id="password" name="password" placeholder="********"
+          <input v-model="password" type="password" placeholder="********"
                  class="w-full px-3 py-2 mt-1 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#223300]">
         </div>
         
@@ -47,7 +47,7 @@
         </div>
         
         <!-- Button -->
-        <button type="submit"
+        <button @click="login" type="submit"
                 class="w-full bg-[#4B5D16] text-white py-2 rounded-md font-medium hover:bg-[#223300] transition">
           Login
         </button>
@@ -56,3 +56,21 @@
   </div>
   </div>
 </template>
+
+<script setup>
+import { useRouter } from 'vue-router'
+import { ref } from 'vue'
+
+const router = useRouter()
+const username = ref('')
+const password = ref('')
+
+function login() {
+  if (username.value === 'amilin' && password.value === 'amilin') {
+    localStorage.setItem('authUser', username.value)
+    router.push('/')
+  } else {
+    alert('Username atau password salah!')
+  }
+}
+</script>

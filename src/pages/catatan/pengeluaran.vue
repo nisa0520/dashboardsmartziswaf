@@ -8,9 +8,8 @@
           <p class="text-lg text-[#223300]">Catatan / Catatan Pengeluaran</p>
         </div>
       </div>
-
-               <div class="flex flex-wrap items-center justify-between mb-4">
-            <div class="flex items-center justify-between mb-4 space-x-3">
+      <div class="flex flex-wrap items-center justify-between mb-4">
+      <div class="flex items-center justify-between mb-4 space-x-3">
 <div class="relative w-64">
     <input
       type="text"
@@ -160,7 +159,7 @@
 
       <!-- Modal Hapus Data -->
       <div v-if="deleteData" style="background: rgba(128, 128, 128, 0.37);" 
-     class="bg-gray-200 fixed inset-0 flex items-center justify-center">
+     class="bg-gray-200 fixed inset-0 flex items-center justify-center z-50">
       <div class="bg-white shadow rounded-md px-6 py-6 text-center">
         <div class="flex items-center justify-center mb-4">
         <img src="/mark.png" class="h-20 w-20">

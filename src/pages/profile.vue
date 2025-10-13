@@ -14,7 +14,7 @@
       <aside
         :class="[
           'p-4 flex flex-col transition-all duration-300 shadow-lg rounded-lg',
-          collapsed ? 'w-20' : 'w-60',
+          // collapsed ? 'w-20' : 'w-60',
           'bg-white text-black overflow-y-auto'
         ]"
       >
