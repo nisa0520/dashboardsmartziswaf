@@ -25,7 +25,7 @@
     </svg>
   </div>
 
-      <div class="flex gap-2 mr-5 sm:mt-0 space-x-3">
+      <div class="flex gap-2 mr-5 sm:mt-0">
          <button @click="tambahData = true" class="bg-[#223300] text-white px-4 py-2 rounded-lg shadow-lg text-sm hover:bg-[#4B5D16]">
           <span><img src="/plus.png" alt="filter" class="w-5 h-5 inline-block" />
           Tambah Data Cluster Baru</span>
@@ -34,7 +34,7 @@
       </div>
 
       <!-- Modal Tambah Data -->
-<div v-if="tambahData" style="background: rgba(128, 128, 128, 0.37);" class="bg-gray-200 fixed inset-0 flex items-center justify-center">
+<div v-if="tambahData" style="background: rgba(128, 128, 128, 0.37);" class="fixed inset-0 flex items-center justify-center z-50">
       <div class="bg-white shadow rounded-md px-6 py-6 max-w-lg w-full">
     <!-- Form -->
     <div class="flex-1">

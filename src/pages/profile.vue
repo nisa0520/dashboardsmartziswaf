@@ -30,9 +30,9 @@
             <!-- Tombol Edit -->
             <button
               type="button"
-              class="absolute bottom-2 right-11 translate-x-1 translate-y-1 bg-[#223300] hover:bg-[#4B5D16] text-white p-2 rounded-full shadow-md"
+              class="absolute bottom-1 right-7 translate-x-1 translate-y-1 bg-[#223300] hover:bg-[#4B5D16] text-white p-2 rounded-full shadow-md"
             >
-              <img src="patlot.png" alt="edit" class="w-6 h-6" />
+              <img src="patlot.png" alt="edit" class="w-5 h-5" />
             </button>
           </div>
           <h2 class="font-bold text-[#223300]">Amilin</h2>

@@ -40,6 +40,7 @@
             <tr>
               <th class="text-left py-3 px-4 font-semibold text-white border border-gray-300">No</th>
               <th class="text-left py-3 px-4 font-semibold text-white border border-gray-300">Nama</th>
+              <th class="text-left py-3 px-4 font-semibold text-white border border-gray-300">Status</th>
               <th class="text-left py-3 px-4 font-semibold text-white border border-gray-300">Aksi</th>
             </tr>
           </thead>
@@ -47,6 +48,7 @@
             <tr class="text-left text-black bg-[#223300]/50">
               <td class="py-3 px-4 border border-gray-300">1</td>
               <td class="py-3 px-4 border border-gray-300">Lani</td>
+              <td class="py-3 px-4 border border-gray-300">Muzakki</td>
               <td class="py-3 px-4 border border-gray-300">
                 <button class="bg-[#223300] p-1 rounded-lg border border-black/50 hover:bg-[#4B5D16]">
                   <RouterLink to="/dataMaster/lihatUmat">
@@ -57,6 +59,7 @@
             <tr class="text-left text-black bg-[#223300]/25">
               <td class="py-3 px-4 border border-gray-300">2</td>
               <td class="py-3 px-4 border border-gray-300">Amir</td>
+              <td class="py-3 px-4 border border-gray-300">Mustahik</td>
               <td class="py-3 px-4 border border-gray-300">
                 <button class="bg-[#223300] p-1 rounded-lg border border-black/50 hover:bg-[#4B5D16]">
                   <RouterLink to="/dataMaster/lihatAsnaf">
